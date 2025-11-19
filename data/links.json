@@ -1,0 +1,26 @@
+[
+  {
+    "id": "87d29c90-e2d8-4c3c-ae4f-eaf94a3283ba",
+    "slug": "fdgg",
+    "targetUrl": "https://www.example.com/blog/2025/launch-announcement",
+    "createdAt": "2025-11-19T16:29:09.285Z",
+    "clicks": 2,
+    "lastAccessedAt": "2025-11-19T16:29:22.249Z"
+  },
+  {
+    "id": "89df2996-5b60-48a4-8a48-9b7ca4691edd",
+    "slug": "launch-2025",
+    "targetUrl": "https://example.com/landing",
+    "createdAt": "2025-11-19T16:37:27.407Z",
+    "clicks": 0,
+    "lastAccessedAt": null
+  },
+  {
+    "id": "52e0aec1-dd8d-4565-a717-095c155427ab",
+    "slug": "fgh",
+    "targetUrl": "https://www.example.com/blog/2025/launch-announcement/how-we-built-atlas-shortener?utm_source=newsletter&utm_medium=email&utm_campaign=product_launch`%20-%20`https://docs.google.com/forms/d/e/1FAIpQLSf8Q-demo-form/viewform?usp=sf_link`%20-%20`https://github.com/acme/team-reports/blob/main/2025/quarterly-plan.pdf`%20-%20`https://calendar.google.com/calendar/u/0/r/eventedit?text=Product+Launch+Sync&dates=20250115T160000Z/20250115T170000Z&details=Walkthrough",
+    "createdAt": "2025-11-19T16:40:33.548Z",
+    "clicks": 1,
+    "lastAccessedAt": "2025-11-19T16:40:37.304Z"
+  }
+]
